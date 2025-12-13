@@ -3,6 +3,7 @@
 interface TestimonialCardProps {
   nombre: string
   videoUrl: string
+  comunidad: string
 }
 
 function getYouTubeEmbedUrl(url: string): string {
@@ -19,13 +20,27 @@ function getYouTubeEmbedUrl(url: string): string {
   return url
 }
 
-export function TestimonialCard({ nombre, videoUrl }: TestimonialCardProps) {
+function getGradientForName(name: string) {
+  const gradients = [
+    "from-purple-500 to-blue-500",
+    "from-pink-500 to-purple-500",
+    "from-blue-500 to-cyan-500",
+    "from-violet-500 to-fuchsia-500",
+    "from-indigo-500 to-purple-500",
+  ]
+  const index = name.charCodeAt(0) % gradients.length
+  return gradients[index]
+}
+
+export function TestimonialCard({ nombre, videoUrl, comunidad }: TestimonialCardProps) {
   const embedUrl = getYouTubeEmbedUrl(videoUrl)
+  const inicial = nombre.charAt(0).toUpperCase()
+  const gradientClass = getGradientForName(nombre)
 
   return (
-    <div className="w-full bg-klouser-dark rounded-3xl overflow-hidden shadow-xl">
-      {/* YouTube Embed - Aspect ratio 9:16 para vertical */}
-      <div className="relative aspect-[9/16] w-full">
+    <div className="w-full max-w-[400px] mx-auto mb-8">
+      {/* Video Container con proporción vertical perfecta */}
+      <div className="relative bg-black rounded-3xl overflow-hidden shadow-2xl" style={{ aspectRatio: "9/16" }}>
         <iframe
           src={embedUrl}
           title={`Testimonio de ${nombre}`}
@@ -33,15 +48,12 @@ export function TestimonialCard({ nombre, videoUrl }: TestimonialCardProps) {
           allowFullScreen
           className="absolute inset-0 h-full w-full"
         />
-      </div>
 
-      <div className="px-4 py-4 flex items-center gap-3">
-        <div className="h-10 w-10 rounded-full bg-gradient-to-br from-klouser-pink to-klouser-blue flex items-center justify-center">
-          <span className="text-white font-bold text-sm">{nombre.charAt(0)}</span>
-        </div>
-        <div>
-          <p className="font-bold text-white">{nombre}</p>
-          <p className="text-sm text-white/60">Suscriptor</p>
+        <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black via-black/90 to-transparent p-6 pb-8">
+          <div className="text-left">
+            <h3 className="text-2xl font-bold text-white leading-tight mb-1">{nombre}</h3>
+            <p className="text-base text-gray-300">Miembro fundador de {comunidad} ✨</p>
+          </div>
         </div>
       </div>
     </div>
