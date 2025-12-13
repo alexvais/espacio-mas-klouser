@@ -14,62 +14,55 @@ export interface CreadorData {
 
 export const creadoresData: CreadorData[] = [
   {
-    username: "mariagarcia",
-    comunidad: "Tribu Exclusiva de Encuentro",
-    creador: "María García",
+    username: "YogaTierra",
+    comunidad: "Club de Profes Yoga Tierra",
+    creador: "Bar",
     descripcion: "Testimonios reales de nuestra comunidad",
     testimonios: [
       {
         id: 1,
-        nombre: "Ana Martínez",
-        videoUrl: "https://www.youtube.com/shorts/dQw4w9WgXcQ",
+        nombre: "Ana Elena Quintia",
+        videoUrl: "https://youtube.com/shorts/fYZr2W3fSe0?feature=share",
       },
       {
         id: 2,
-        nombre: "Carlos López",
-        videoUrl: "https://www.youtube.com/shorts/dQw4w9WgXcQ",
+        nombre: "Ana Paula Herrada",
+        videoUrl: "https://youtube.com/shorts/Yo5XLK4olgs?feature=share",
       },
       {
         id: 3,
-        nombre: "Lucía Fernández",
-        videoUrl: "https://www.youtube.com/shorts/dQw4w9WgXcQ",
+        nombre: "Natalia Calvo",
+        videoUrl: "https://youtube.com/shorts/yC7T1TZnXew?feature=share",
       },
       {
         id: 4,
-        nombre: "Diego Rodríguez",
-        videoUrl: "https://www.youtube.com/shorts/dQw4w9WgXcQ",
+        nombre: "Paula Fernandez",
+        videoUrl: "https://youtube.com/shorts/MbwlM_wFT1Y?feature=share",
       },
       {
         id: 5,
-        nombre: "Valentina Sánchez",
-        videoUrl: "https://www.youtube.com/shorts/dQw4w9WgXcQ",
+        nombre: "Serena Ablin",
+        videoUrl: "https://youtube.com/shorts/KCR51jGE2rQ?feature=share",
+      },
+      {
+        id: 6,
+        nombre: "Silvina Peppino",
+        videoUrl: "https://youtube.com/shorts/b5NS1ig5SDQ?feature=share",
+      },
+      {
+        id: 7,
+        nombre: "Andrea Pautasso",
+        videoUrl: "https://youtube.com/shorts/6fxsHM_kGoE?feature=share",
+      },
+      {
+        id: 8,
+        nombre: "Claire Cornus",
+        videoUrl: "https://youtube.com/shorts/cfQDJ9prL_U?feature=share",
       },
     ],
   },
-  {
-    username: "juanperez",
-    comunidad: "Comunidad Fitness Pro",
-    creador: "Juan Pérez",
-    descripcion: "Transformaciones reales de mis alumnos",
-    testimonios: [
-      {
-        id: 1,
-        nombre: "Roberto Silva",
-        videoUrl: "https://www.youtube.com/shorts/dQw4w9WgXcQ",
-      },
-      {
-        id: 2,
-        nombre: "Camila Torres",
-        videoUrl: "https://www.youtube.com/shorts/dQw4w9WgXcQ",
-      },
-      {
-        id: 3,
-        nombre: "Martín Gómez",
-        videoUrl: "https://www.youtube.com/shorts/dQw4w9WgXcQ",
-      },
-    ],
-  },
-]
+];
+
 
 export function getCreadorByUsername(username: string): CreadorData | undefined {
   return creadoresData.find((c) => c.username === username)
