@@ -152,8 +152,24 @@
   }
 }
 
+/* Adding floating animation for share button */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
 .animate-fadeIn {
   animation: fadeIn 1s ease-out;
+}
+
+/* Adding float animation class */
+.animate-float {
+  animation: float 3s ease-in-out infinite;
 }
 
 html {

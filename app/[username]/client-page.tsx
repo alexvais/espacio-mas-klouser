@@ -2,6 +2,8 @@
 
 import { Header } from "@/components/header"
 import { TestimonialsGrid } from "@/components/testimonials-grid"
+import Link from "next/link"
+import Image from "next/image"
 
 interface CreadorData {
   comunidad: string
@@ -69,20 +71,16 @@ export function CreadorPageClient({
       <main className="mx-auto max-w-sm px-4 py-8">
         <TestimonialsGrid testimonios={testimonios} comunidad={comunidad} />
 
-        <section className="min-h-screen snap-start flex flex-col items-center justify-center px-6 py-12 text-center mt-12">
-          <div className="max-w-lg space-y-6 animate-fadeIn">
-            <h2 className="text-3xl font-bold leading-tight">
-              Estas son solo algunas
-              <br />
-              de las voces
-            </h2>
-            <p className="text-lg text-purple-200 leading-relaxed">
-              de las personas que
-              <br />
-              forman parte de tu comunidad
-            </p>
+        <section className="h-screen snap-start flex flex-col items-center justify-center px-6 text-center -mx-4">
+          <div className="max-w-lg space-y-8 animate-fadeIn">
+            <div className="space-y-4">
+              <h2 className="text-4xl font-bold leading-tight text-white">Las buenas historias se comparten ✨</h2>
+              <p className="text-lg text-purple-200 leading-relaxed">
+                Inspirá a otros a recorrer el camino que muchos ya empezaron.
+              </p>
+            </div>
 
-            <div className="pt-6">
+            <div className="pt-4">
               <button
                 onClick={() => {
                   if (typeof window !== "undefined" && navigator.share) {
@@ -93,7 +91,7 @@ export function CreadorPageClient({
                     })
                   }
                 }}
-                className="bg-white text-purple-900 px-8 py-4 rounded-full font-bold text-base shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200"
+                className="relative bg-gradient-to-b from-neutral-800 to-black text-white px-12 py-4 rounded-full font-bold text-lg shadow-[0_0_30px_rgba(167,139,250,0.7)] hover:shadow-[0_0_50px_rgba(196,181,253,0.9)] hover:scale-105 transition-all duration-300 animate-float"
               >
                 Compartir en redes
               </button>
@@ -101,8 +99,25 @@ export function CreadorPageClient({
           </div>
         </section>
 
-        <footer className="pb-8 text-center">
-          <p className="text-sm text-purple-200/70">2025 en comunidad</p>
+        <section className="min-h-screen snap-start flex flex-col items-center justify-center px-6 py-12 text-center -mx-4">
+          <div className="max-w-sm space-y-8 animate-fadeIn">
+            <Image src="/images/logo.png" alt="Espacio Klouser" width={300} height={120} className="mx-auto" />
+
+            <p className="text-lg text-purple-200">Descubrí más comunidades que participaron de Espacio Klouser</p>
+
+            <div className="pt-4">
+              <Link
+                href="/"
+                className="inline-block border-2 border-white/30 text-white px-10 py-4 rounded-full font-semibold text-base hover:bg-white/10 hover:border-white/50 transition-all duration-200"
+              >
+                Ver todas las comunidades
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        <footer className="pb-8 text-center -mx-4">
+          <p className="text-sm text-purple-300">2025 en comunidad</p>
         </footer>
       </main>
     </div>
