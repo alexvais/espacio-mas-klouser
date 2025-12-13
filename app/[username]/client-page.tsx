@@ -44,7 +44,7 @@ export function CreadorPageClient({
           </div>
 
           <div className="pt-6 space-y-3">
-            <p className="text-lg text-purple-200">Frena un segundo...</p>
+            <p className="text-lg text-purple-200">Respirá un segundo...</p>
             <p className="text-xl font-semibold text-white leading-snug">
               y mirá todo el impacto que
               <br />
@@ -72,7 +72,7 @@ export function CreadorPageClient({
         <TestimonialsGrid testimonios={testimonios} comunidad={comunidad} />
 
         <section className="h-screen snap-start flex flex-col items-center justify-center px-6 text-center -mx-4">
-          <div className="max-w-lg space-y-8 animate-fadeIn">
+          <div className="max-w-sm space-y-8 animate-fadeIn">
             <div className="space-y-4">
               <h2 className="text-4xl font-bold leading-tight text-white">Las buenas historias se comparten ✨</h2>
               <p className="text-lg text-purple-200 leading-relaxed">
@@ -103,7 +103,7 @@ export function CreadorPageClient({
           <div className="max-w-sm space-y-8 animate-fadeIn">
             <Image src="/images/logo.png" alt="Espacio Klouser" width={300} height={120} className="mx-auto" />
 
-            <p className="text-lg text-purple-200">Descubrí más comunidades que participaron de Espacio Klouser</p>
+            <p className="text-lg text-purple-200">Descubrí más comunidades que participaron de Espacio + Klouser</p>
 
             <div className="pt-4">
               <Link
