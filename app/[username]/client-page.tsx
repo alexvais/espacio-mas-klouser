@@ -110,7 +110,7 @@ export function CreadorPageClient({
                 href="/"
                 className="inline-block border-2 border-white/30 text-white px-10 py-4 rounded-full font-semibold text-base hover:bg-white/10 hover:border-white/50 transition-all duration-200"
               >
-                Ver todas las comunidades
+                Ver más comunidades
               </Link>
             </div>
           </div>
