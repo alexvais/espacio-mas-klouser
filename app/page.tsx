@@ -33,12 +33,9 @@ export default function HomePage() {
                 href={`/${creador.username}`}
                 className="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-purple-800/50 to-indigo-800/50 backdrop-blur-sm p-5 border border-purple-500/20 shadow-lg transition-all hover:shadow-2xl hover:scale-[1.02] active:scale-[0.98]"
               >
-                <div className="flex items-center gap-3">
-                  <div className="flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-pink-500 to-purple-500 shadow-lg flex-shrink-0">
-                    <span className="text-xl font-bold text-white">{creador.creador.charAt(0)}</span>
-                  </div>
+                <div className="flex items-center justify-between gap-3">
                   <div className="flex-1 min-w-0">
-                    <h2 className="text-lg font-bold text-white truncate mb-0.5">{creador.comunidad}</h2>
+                    <h2 className="text-xl font-bold text-white mb-1">{creador.comunidad}</h2>
                     <p className="text-sm text-purple-200">
                       {creador.creador} · <span className="text-purple-300">@{creador.username}</span>
                     </p>
