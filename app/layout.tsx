@@ -15,23 +15,25 @@ export const metadata: Metadata = {
     title: "Testimonios | Espacio Klouser",
     description: "Testimonios reales de nuestra comunidad de creadores",
     type: "website",
-  },
-  icons: {
-    icon: [
+    images: [
       {
-        url: "/icon-light-32x32.png",
-        media: "(prefers-color-scheme: light)",
-      },
-      {
-        url: "/icon-dark-32x32.png",
-        media: "(prefers-color-scheme: dark)",
-      },
-      {
-        url: "/icon.svg",
-        type: "image/svg+xml",
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Espacio Klouser - 13/12/25",
       },
     ],
-    apple: "/apple-icon.png",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Testimonios | Espacio Klouser",
+    description: "Testimonios reales de nuestra comunidad de creadores",
+    images: ["/og-image.png"],
+  },
+  icons: {
+    icon: "/favicon.png",
+    shortcut: "/favicon.png",
+    apple: "/favicon.png",
   },
 }
 
