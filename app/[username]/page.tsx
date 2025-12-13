@@ -10,8 +10,8 @@ export function generateStaticParams() {
 }
 
 // Metadata dinámica por creador
-export async function generateMetadata({ params }: { params: { username: string } }) {
-  const { username } = params
+export async function generateMetadata({ params }: { params: Promise<{ username: string }> }) {
+  const { username } = await params
   const creador = getCreadorByUsername(username)
 
   if (!creador) {
@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: { username: string 
   }
 }
 
-export default async function CreadorPage({ params }: { params: { username: string } }) {
-  const { username } = params
+export default async function CreadorPage({ params }: { params: Promise<{ username: string }> }) {
+  const { username } = await params
   const creadorData = getCreadorByUsername(username)
 
   // Si no existe el username, mostrar 404
