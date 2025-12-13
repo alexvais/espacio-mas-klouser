@@ -44,7 +44,7 @@ export function CreadorPageClient({
           <div className="pt-6 space-y-3">
             <p className="text-lg text-purple-200">Frena un segundo...</p>
             <p className="text-xl font-semibold text-white leading-snug">
-              y mira todo el impacto que
+              y mirá todo el impacto que
               <br />
               estás logrando con "{comunidad}"
             </p>
